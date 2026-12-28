@@ -3,6 +3,8 @@ tgcrypto==1.2.5
 pyromod==1.5
 cloudscraper==1.2.71
 aiohttp==3.9.1
+aiodns
+uvloop; sys_platform != "win32"
 requests==2.31.0
 pycryptodome==3.19.0
 pytz==2023.3
